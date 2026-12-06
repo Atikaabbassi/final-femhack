@@ -14,6 +14,7 @@ body {
 }
 
 
+
 .wrapper {
   display: flex;
   min-height: 100vh;
@@ -364,4 +365,8 @@ body {
     width: 100%;
   }
  
+}
+
+.head{
+  font-weight: bold;
 }
