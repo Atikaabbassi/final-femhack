@@ -1,0 +1,302 @@
+/* ============================
+   NOTIFICATIONS PAGE STYLES
+   (base + sidebar styles style.css se aa rahe hain)
+   ============================ */
+
+/* ---------- HEADER ACTIONS ---------- */
+.header-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+/* ---------- TABS ---------- */
+.notif-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 18px;
+  border-bottom: 1px solid #e5e7eb;
+  padding-bottom: 14px;
+}
+
+.tab-btn {
+  border: 1px solid #e5e7eb;
+  background-color: #ffffff;
+  color: #475569;
+  font-size: 13px;
+  font-weight: 500;
+  font-family: inherit;
+  padding: 8px 14px;
+  border-radius: 999px;
+  cursor: pointer;
+  transition: 0.2s;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  white-space: nowrap;
+}
+
+.tab-btn:hover {
+  border-color: #c7d2fe;
+  color: #4f46e5;
+}
+
+.tab-btn.active {
+  background-color: #4f46e5;
+  border-color: #4f46e5;
+  color: #ffffff;
+  font-weight: 600;
+}
+
+.tab-count {
+  background-color: #eef2ff;
+  color: #4f46e5;
+  font-size: 11px;
+  font-weight: 700;
+  padding: 1px 7px;
+  border-radius: 999px;
+}
+
+.tab-btn.active .tab-count {
+  background-color: rgba(255, 255, 255, 0.22);
+  color: #ffffff;
+}
+
+/* Results info */
+.results-info {
+  font-size: 13px;
+  color: #64748b;
+  margin-bottom: 16px;
+}
+
+.results-info strong {
+  color: #dc2626;
+  font-weight: 700;
+}
+
+/* ---------- NOTIFICATIONS LIST ---------- */
+.notif-list {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+/* ---------- NOTIFICATION CARD ---------- */
+.notif-card {
+  position: relative;
+  background-color: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  padding: 18px 20px;
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  transition: 0.25s;
+}
+
+.notif-card:hover {
+  border-color: #c7d2fe;
+  box-shadow: 0 8px 20px rgba(15, 23, 42, 0.06);
+}
+
+/* Unread state */
+.notif-card.unread {
+  background-color: #f8faff;
+  border-color: #c7d2fe;
+}
+
+.notif-card.unread:hover {
+  border-color: #4f46e5;
+}
+
+.unread-dot {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  width: 9px;
+  height: 9px;
+  background-color: #4f46e5;
+  border-radius: 50%;
+  box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.18);
+}
+
+/* Icon */
+.notif-icon {
+  width: 46px;
+  height: 46px;
+  flex-shrink: 0;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+}
+
+/* Main content */
+.notif-main {
+  flex: 1;
+  min-width: 0;
+  padding-right: 18px; /* space for unread-dot */
+}
+
+.notif-title-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px 14px;
+  margin-bottom: 6px;
+}
+
+.notif-title-row h3 {
+  font-size: 15px;
+  color: #0f172a;
+}
+
+.notif-time {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 12px;
+  color: #94a3b8;
+  white-space: nowrap;
+}
+
+.notif-desc {
+  font-size: 13px;
+  color: #475569;
+  line-height: 1.55;
+  margin-bottom: 12px;
+}
+
+.notif-desc strong {
+  color: #0f172a;
+}
+
+.notif-id {
+  background-color: #f1f5f9;
+  color: #4f46e5;
+  font-size: 11.5px;
+  font-weight: 600;
+  padding: 1px 7px;
+  border-radius: 6px;
+  white-space: nowrap;
+}
+
+/* Actions */
+.notif-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+/* ---------- BUTTONS ---------- */
+.btn-sm {
+  padding: 8px 14px;
+  font-size: 13px;
+  border-radius: 8px;
+  white-space: nowrap;
+}
+
+.btn-outline {
+  background-color: #ffffff;
+  color: #4f46e5;
+  border: 1px solid #c7d2fe;
+  font-size: 14px;
+  font-weight: 600;
+  padding: 10px 18px;
+  border-radius: 8px;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  transition: 0.2s;
+  font-family: inherit;
+  cursor: pointer;
+}
+
+.btn-outline:hover {
+  background-color: #eef2ff;
+  border-color: #4f46e5;
+}
+
+.btn-danger-soft {
+  color: #dc2626;
+  border-color: #fecaca;
+  background-color: #fff5f5;
+}
+
+.btn-danger-soft:hover {
+  background-color: #fee2e2;
+  border-color: #dc2626;
+}
+
+/* ---------- EXTRA SOFT COLORS ---------- */
+.pink-soft {
+  background-color: #fce7f3;
+  color: #db2777;
+}
+
+.purple-soft {
+  background-color: #f3e8ff;
+  color: #9333ea;
+}
+
+/* ============================
+   RESPONSIVE
+   ============================ */
+
+@media (max-width: 850px) {
+  .top-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .header-actions {
+    width: 100%;
+  }
+
+  .header-actions .btn-sm {
+    flex: 1;
+    justify-content: center;
+  }
+}
+
+@media (max-width: 600px) {
+  .notif-card {
+    padding: 14px 16px;
+    gap: 12px;
+  }
+
+  .notif-icon {
+    width: 40px;
+    height: 40px;
+    font-size: 15px;
+  }
+
+  .notif-title-row h3 {
+    font-size: 14px;
+  }
+
+  .notif-desc {
+    font-size: 12.5px;
+  }
+
+  .notif-time {
+    font-size: 11px;
+  }
+
+  .notif-actions .btn-sm {
+    flex: 1;
+    justify-content: center;
+  }
+
+  .unread-dot {
+    top: 12px;
+    right: 12px;
+  }
+
+  .notif-main {
+    padding-right: 12px;
+  }
+}

@@ -1,0 +1,323 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Policies & FAQ • Sahulat</title>
+
+    <!-- FONT AWESOME CDN -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
+      integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+
+    <!-- SHARED STYLES (sidebar + base) -->
+    <link rel="stylesheet" href="./style.css" />
+
+    <!-- POLICIES & FAQ PAGE STYLES -->
+    <link rel="stylesheet" href="./policies.css" />
+  </head>
+  <body>
+    <div class="wrapper">
+      <!-- ///SIDEBAR/// -->
+      <aside class="sidebar">
+        <div class="sidebar-top">
+          <a href="./index.html" class="logo">
+            <img
+              src="./assest/images/sahulat-logo-transparent (1).png"
+              alt="Sahulat"
+            />
+          </a>
+
+          <nav class="side-nav">
+            <a href="./index.html" class="nav-link">
+              <i class="fa-solid fa-table-cells-large"></i> Dashboard
+            </a>
+            <a href="./service.html" class="nav-link">
+              <i class="fa-solid fa-wand-magic-sparkles"></i> Services
+            </a>
+            <a href="./booking.html" class="nav-link">
+              <i class="fa-regular fa-calendar"></i> Bookings
+            </a>
+            <a href="./wallet.html" class="nav-link">
+              <i class="fa-solid fa-wallet"></i> Wallet
+            </a>
+            <a href="./notification.html" class="nav-link space-between">
+              <span><i class="fa-regular fa-bell"></i> Notifications</span>
+              <span class="notif-badge">1</span>
+            </a>
+            <a href="./policies.html" class="nav-link active">
+              <i class="fa-regular fa-circle-question"></i> Policies & FAQ
+            </a>
+            <a href="./settings.html" class="nav-link">
+              <i class="fa-solid fa-gear"></i> Settings
+            </a>
+          </nav>
+        </div>
+
+        <div class="sidebar-bottom">
+          <div class="wallet-card">
+            <small>Sahulat Wallet</small>
+            <h3>PKR 5,000</h3>
+          </div>
+
+          <div class="user-profile">
+            <div class="user-left">
+              <div class="avatar">NE</div>
+              <div>
+                <h4>neha</h4>
+                <p>Customer</p>
+              </div>
+            </div>
+            <a href="#logout" class="logout-icon" title="Logout">
+              <i class="fa-solid fa-arrow-right-from-bracket"></i>
+            </a>
+          </div>
+        </div>
+      </aside>
+      <!-- ///SIDEBAR END/// -->
+
+      <!-- ///MAIN SIDE/// -->
+      <div class="mainside">
+        <div class="top-header">
+          <div>
+            <h1>Policies & FAQ</h1>
+            <p>Everything you need to know about Sahulat — rules, refunds, and answers</p>
+          </div>
+          <a href="#contact" class="btn-primary">
+            <i class="fa-solid fa-headset"></i> Contact Support
+          </a>
+        </div>
+
+        <!-- POLICY HIGHLIGHT CARDS -->
+        <div class="policy-grid">
+          <a href="#refunds" class="policy-card">
+            <div class="policy-icon blue-soft">
+              <i class="fa-solid fa-rotate-left"></i>
+            </div>
+            <div>
+              <h3>Refund Policy</h3>
+              <p>Full refund if cancelled 24 hours before service</p>
+            </div>
+            <i class="fa-solid fa-arrow-right policy-arrow"></i>
+          </a>
+
+          <a href="#cancellation" class="policy-card">
+            <div class="policy-icon green-soft">
+              <i class="fa-regular fa-calendar-xmark"></i>
+            </div>
+            <div>
+              <h3>Cancellation</h3>
+              <p>Free cancellation window and late fees</p>
+            </div>
+            <i class="fa-solid fa-arrow-right policy-arrow"></i>
+          </a>
+
+          <a href="#privacy" class="policy-card">
+            <div class="policy-icon yellow-soft">
+              <i class="fa-solid fa-lock"></i>
+            </div>
+            <div>
+              <h3>Privacy & Data</h3>
+              <p>How we protect your personal information</p>
+            </div>
+            <i class="fa-solid fa-arrow-right policy-arrow"></i>
+          </a>
+
+          <a href="#terms" class="policy-card">
+            <div class="policy-icon pink-soft">
+              <i class="fa-solid fa-file-contract"></i>
+            </div>
+            <div>
+              <h3>Terms of Service</h3>
+              <p>User responsibilities and platform rules</p>
+            </div>
+            <i class="fa-solid fa-arrow-right policy-arrow"></i>
+          </a>
+        </div>
+
+        <!-- FAQ SECTION -->
+        <div class="panel faq-panel">
+          <div class="panel-header">
+            <div>
+              <h3>Frequently Asked Questions</h3>
+              <p class="panel-sub">Find quick answers to common questions</p>
+            </div>
+          </div>
+
+          <!-- Search -->
+          <div class="faq-search">
+            <i class="fa-solid fa-magnifying-glass"></i>
+            <input type="text" placeholder="Search for a question..." />
+          </div>
+
+          <!-- Category chips -->
+          <div class="faq-chips">
+            <button class="faq-chip active">All</button>
+            <button class="faq-chip">Bookings</button>
+            <button class="faq-chip">Payments</button>
+            <button class="faq-chip">Refunds</button>
+            <button class="faq-chip">Account</button>
+            <button class="faq-chip">Specialists</button>
+          </div>
+
+          <!-- FAQ Accordion -->
+          <div class="faq-list">
+            <!-- 1 -->
+            <details class="faq-item" open>
+              <summary class="faq-question">
+                <span>How do I book a service on Sahulat?</span>
+                <i class="fa-solid fa-chevron-down faq-chevron"></i>
+              </summary>
+              <div class="faq-answer">
+                <p>
+                  Simply go to the <strong>Services</strong> page, browse verified
+                  specialists, choose your preferred service, pick a date and
+                  time, and confirm. Payment is deducted from your Sahulat Wallet
+                  instantly, and you'll receive a confirmation notification.
+                </p>
+              </div>
+            </details>
+
+            <!-- 2 -->
+            <details class="faq-item">
+              <summary class="faq-question">
+                <span>When will I get my refund if I cancel?</span>
+                <i class="fa-solid fa-chevron-down faq-chevron"></i>
+              </summary>
+              <div class="faq-answer">
+                <p>
+                  Refunds are processed instantly to your Sahulat Wallet if you
+                  cancel at least <strong>24 hours before</strong> the scheduled
+                  service. Cancellations within 24 hours are subject to a 20%
+                  cancellation fee. Refunds to bank accounts take 3–5 business days.
+                </p>
+              </div>
+            </details>
+
+            <!-- 3 -->
+            <details class="faq-item">
+              <summary class="faq-question">
+                <span>Are all specialists verified?</span>
+                <i class="fa-solid fa-chevron-down faq-chevron"></i>
+              </summary>
+              <div class="faq-answer">
+                <p>
+                  Yes. Every specialist on Sahulat goes through a strict
+                  verification process including CNIC checks, skill assessment,
+                  and background review. Only verified providers appear in the
+                  Services catalog with the green <strong>Verified</strong> badge.
+                </p>
+              </div>
+            </details>
+
+            <!-- 4 -->
+            <details class="faq-item">
+              <summary class="faq-question">
+                <span>How do I add funds to my wallet?</span>
+                <i class="fa-solid fa-chevron-down faq-chevron"></i>
+              </summary>
+              <div class="faq-answer">
+                <p>
+                  Go to the <strong>Wallet</strong> page and click "Add Funds".
+                  You can top up via bank transfer, JazzCash, EasyPaisa, or debit
+                  card. The amount reflects in your wallet instantly for digital
+                  methods, or within minutes for bank transfers.
+                </p>
+              </div>
+            </details>
+
+            <!-- 5 -->
+            <details class="faq-item">
+              <summary class="faq-question">
+                <span>Can I reschedule a booking?</span>
+                <i class="fa-solid fa-chevron-down faq-chevron"></i>
+              </summary>
+              <div class="faq-answer">
+                <p>
+                  Yes, you can reschedule any upcoming booking up to
+                  <strong>4 hours before</strong> the scheduled time from the
+                  Bookings page. The specialist will be notified and must confirm
+                  the new time. Rescheduling is free the first time; subsequent
+                  changes may incur a small fee.
+                </p>
+              </div>
+            </details>
+
+            <!-- 6 -->
+            <details class="faq-item">
+              <summary class="faq-question">
+                <span>What if I'm not satisfied with the service?</span>
+                <i class="fa-solid fa-chevron-down faq-chevron"></i>
+              </summary>
+              <div class="faq-answer">
+                <p>
+                  If the service quality doesn't meet expectations, you can raise
+                  a dispute within <strong>48 hours</strong> of completion from
+                  your Bookings page. Our support team will review the case, and
+                  if valid, issue a partial or full refund. Your feedback is also
+                  visible to future customers.
+                </p>
+              </div>
+            </details>
+
+            <!-- 7 -->
+            <details class="faq-item">
+              <summary class="faq-question">
+                <span>How is my personal data protected?</span>
+                <i class="fa-solid fa-chevron-down faq-chevron"></i>
+              </summary>
+              <div class="faq-answer">
+                <p>
+                  We follow industry-standard encryption (SSL/TLS) for all data in
+                  transit, and store data encrypted at rest. Personal information
+                  is never shared with specialists beyond what's necessary
+                  (name, address for the visit). You can request data deletion
+                  anytime from Settings.
+                </p>
+              </div>
+            </details>
+
+            <!-- 8 -->
+            <details class="faq-item">
+              <summary class="faq-question">
+                <span>Can I get an invoice for my booking?</span>
+                <i class="fa-solid fa-chevron-down faq-chevron"></i>
+              </summary>
+              <div class="faq-answer">
+                <p>
+                  Absolutely. Every completed booking has an "Invoice" option on
+                  the Bookings page. You can download a PDF invoice showing
+                  breakdown of the service charge, any fees, and payment method.
+                </p>
+              </div>
+            </details>
+          </div>
+        </div>
+
+        <!-- STILL NEED HELP -->
+        <div class="help-banner">
+          <div class="help-icon">
+            <i class="fa-solid fa-headset"></i>
+          </div>
+          <div class="help-text">
+            <h3>Still need help?</h3>
+            <p>Our support team is available 24/7 to assist you.</p>
+          </div>
+          <div class="help-actions">
+            <a href="#chat" class="btn-primary">
+              <i class="fa-regular fa-comment-dots"></i> Live Chat
+            </a>
+            <a href="#email" class="btn-outline">
+              <i class="fa-regular fa-envelope"></i> Email Us
+            </a>
+          </div>
+        </div>
+      </div>
+      <!-- ///MAIN SIDE END/// -->
+    </div>
+  </body>
+</html>

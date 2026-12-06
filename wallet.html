@@ -1,0 +1,276 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Wallet • Sahulat</title>
+
+    <!-- FONT AWESOME CDN -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
+      integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+
+    <!-- SHARED STYLES (sidebar + base) -->
+    <link rel="stylesheet" href="./style.css" />
+
+    <!-- WALLET PAGE STYLES -->
+    <link rel="stylesheet" href="wallet.css" />
+  </head>
+  <body>
+    <div class="wrapper">
+      <!-- ///SIDEBAR/// -->
+      <aside class="sidebar">
+        <div class="sidebar-top">
+          <a href="./index.html" class="logo">
+            <img
+              src="./assites/sahulat-logo-transparent (1).png"
+              alt="Sahulat"
+            />
+          </a>
+
+          <nav class="side-nav">
+            <a href="./index.html" class="nav-link">
+              <i class="fa-solid fa-table-cells-large"></i> Dashboard
+            </a>
+            <a href="./service.html" class="nav-link">
+              <i class="fa-solid fa-wand-magic-sparkles"></i> Services
+            </a>
+            <a href="./booking.html" class="nav-link">
+              <i class="fa-regular fa-calendar"></i> Bookings
+            </a>
+            <a href="./wallet.html" class="nav-link active">
+              <i class="fa-solid fa-wallet"></i> Wallet
+            </a>
+            <a href="./notification.html" class="nav-link space-between">
+              <span><i class="fa-regular fa-bell"></i> Notifications</span>
+              <span class="notif-badge">1</span>
+            </a>
+            <a href="./policiesfaq.html" class="nav-link">
+              <i class="fa-regular fa-circle-question"></i> Policies & FAQ
+            </a>
+            <a href="#settings" class="nav-link">
+              <i class="fa-solid fa-gear"></i> Settings
+            </a>
+          </nav>
+        </div>
+
+        <div class="sidebar-bottom">
+          <div class="wallet-card">
+            <small>Sahulat Wallet</small>
+            <h3>PKR 5,000</h3>
+          </div>
+
+          <div class="user-profile">
+            <div class="user-left">
+              <div class="avatar">NE</div>
+              <div>
+                <h4>neha</h4>
+                <p>Customer</p>
+              </div>
+            </div>
+            <a href="#logout" class="logout-icon" title="Logout">
+              <i class="fa-solid fa-arrow-right-from-bracket"></i>
+            </a>
+          </div>
+        </div>
+      </aside>
+      <!-- ///SIDEBAR END/// -->
+
+      <!-- ///MAIN SIDE/// -->
+      <div class="mainside">
+        <div class="top-header">
+          <div>
+            <h1>My Wallet</h1>
+            <p>Manage your balance, add funds and track transactions</p>
+          </div>
+          <a href="#add-funds" class="btn-primary">
+            <i class="fa-solid fa-plus"></i> Add Funds
+          </a>
+        </div>
+
+        <!-- BALANCE + QUICK STATS -->
+        <div class="wallet-top">
+          <!-- Balance Card -->
+          <div class="balance-card">
+            <div class="balance-head">
+              <span class="balance-label">
+                <i class="fa-solid fa-wallet"></i> Available Balance
+              </span>
+              <span class="balance-chip">Sahulat Wallet</span>
+            </div>
+
+            <h2 class="balance-amount">PKR 5,000.00</h2>
+            <p class="balance-sub">Last updated: Today, 10:24 AM</p>
+
+            <div class="balance-actions">
+              <a href="#add-funds" class="btn-white">
+                <i class="fa-solid fa-plus"></i> Add Funds
+              </a>
+              <a href="#withdraw" class="btn-white-outline">
+                <i class="fa-solid fa-arrow-up-from-bracket"></i> Withdraw
+              </a>
+            </div>
+
+            <div class="balance-glow balance-glow-1"></div>
+            <div class="balance-glow balance-glow-2"></div>
+          </div>
+
+          <!-- Mini Stats -->
+          <div class="wallet-mini-stats">
+            <div class="mini-stat">
+              <div class="mini-icon green-soft">
+                <i class="fa-solid fa-arrow-down"></i>
+              </div>
+              <div>
+                <p>Total Added</p>
+                <h3>PKR 12,000</h3>
+              </div>
+            </div>
+
+            <div class="mini-stat">
+              <div class="mini-icon blue-soft">
+                <i class="fa-solid fa-arrow-up"></i>
+              </div>
+              <div>
+                <p>Total Spent</p>
+                <h3>PKR 7,000</h3>
+              </div>
+            </div>
+
+            <div class="mini-stat">
+              <div class="mini-icon yellow-soft">
+                <i class="fa-solid fa-rotate-left"></i>
+              </div>
+              <div>
+                <p>Refunded</p>
+                <h3>PKR 1,200</h3>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- QUICK ACTIONS -->
+        <div class="quick-actions">
+          <a href="#add-funds" class="quick-action">
+            <div class="qa-icon blue-soft">
+              <i class="fa-solid fa-plus"></i>
+            </div>
+            <span>Add Funds</span>
+          </a>
+          <a href="#withdraw" class="quick-action">
+            <div class="qa-icon green-soft">
+              <i class="fa-solid fa-arrow-up-from-bracket"></i>
+            </div>
+            <span>Withdraw</span>
+          </a>
+          <a href="#bank" class="quick-action">
+            <div class="qa-icon yellow-soft">
+              <i class="fa-solid fa-building-columns"></i>
+            </div>
+            <span>Bank Account</span>
+          </a>
+          <a href="#history" class="quick-action">
+            <div class="qa-icon pink-soft">
+              <i class="fa-solid fa-clock-rotate-left"></i>
+            </div>
+            <span>History</span>
+          </a>
+        </div>
+
+        <!-- TRANSACTIONS -->
+        <div class="panel transactions-panel">
+          <div class="panel-header">
+            <h3>Recent Transactions</h3>
+            <a href="#all" class="link-blue">View All</a>
+          </div>
+
+          <div class="tx-filters">
+            <button class="tx-chip active">All</button>
+            <button class="tx-chip">Added</button>
+            <button class="tx-chip">Spent</button>
+            <button class="tx-chip">Refunds</button>
+          </div>
+
+          <ul class="tx-list">
+            <!-- 1 -->
+            <li class="tx-item">
+              <div class="tx-icon green-soft">
+                <i class="fa-solid fa-arrow-down"></i>
+              </div>
+              <div class="tx-main">
+                <h4>Funds Added</h4>
+                <p>Via Bank Transfer • 06 Dec 2026, 10:24 AM</p>
+              </div>
+              <div class="tx-amount tx-positive">+ PKR 5,000</div>
+            </li>
+
+            <!-- 2 -->
+            <li class="tx-item">
+              <div class="tx-icon blue-soft">
+                <i class="fa-solid fa-arrow-up"></i>
+              </div>
+              <div class="tx-main">
+                <h4>AC Repair & Service</h4>
+                <p>Booking #SH-10241 • 05 Dec 2026, 3:12 PM</p>
+              </div>
+              <div class="tx-amount tx-negative">− PKR 1,500</div>
+            </li>
+
+            <!-- 3 -->
+            <li class="tx-item">
+              <div class="tx-icon green-soft">
+                <i class="fa-solid fa-arrow-down"></i>
+              </div>
+              <div class="tx-main">
+                <h4>Online Teaching</h4>
+                <p>Booking #SH-10238 • 04 Dec 2026, 6:00 PM</p>
+              </div>
+              <div class="tx-amount tx-negative">− PKR 2,000</div>
+            </li>
+
+            <!-- 4 -->
+            <li class="tx-item">
+              <div class="tx-icon yellow-soft">
+                <i class="fa-solid fa-rotate-left"></i>
+              </div>
+              <div class="tx-main">
+                <h4>Refund — Electrician</h4>
+                <p>Booking #SH-10170 cancelled • 02 Dec 2026</p>
+              </div>
+              <div class="tx-amount tx-positive">+ PKR 1,200</div>
+            </li>
+
+            <!-- 5 -->
+            <li class="tx-item">
+              <div class="tx-icon pink-soft">
+                <i class="fa-solid fa-spa"></i>
+              </div>
+              <div class="tx-main">
+                <h4>Beautician at Home</h4>
+                <p>Booking #SH-10188 • 28 Nov 2026</p>
+              </div>
+              <div class="tx-amount tx-negative">− PKR 5,000</div>
+            </li>
+
+            <!-- 6 -->
+            <li class="tx-item">
+              <div class="tx-icon green-soft">
+                <i class="fa-solid fa-arrow-down"></i>
+              </div>
+              <div class="tx-main">
+                <h4>Funds Added</h4>
+                <p>Via JazzCash • 25 Nov 2026, 1:14 PM</p>
+              </div>
+              <div class="tx-amount tx-positive">+ PKR 7,000</div>
+            </li>
+          </ul>
+        </div>
+      </div>
+      <!-- ///MAIN SIDE END/// -->
+    </div>
+  </body>
+</html>

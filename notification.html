@@ -1,0 +1,246 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Notifications • Sahulat</title>
+
+    <!-- FONT AWESOME CDN -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
+      integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+
+    <!-- SHARED STYLES (sidebar + base) -->
+    <link rel="stylesheet" href="./style.css" />
+
+    <!-- NOTIFICATIONS PAGE STYLES -->
+    <link rel="stylesheet" href="./notification.css" />
+  </head>
+  <body>
+    <div class="wrapper">
+      <!-- ///SIDEBAR/// -->
+      <aside class="sidebar">
+        <div class="sidebar-top">
+          <a href="./index.html" class="logo">
+            <img
+              src="./assites/sahulat-logo-transparent (1).png"
+              alt="Sahulat"
+            />
+          </a>
+
+          <nav class="side-nav">
+            <a href="./index.html" class="nav-link">
+              <i class="fa-solid fa-table-cells-large"></i> Dashboard
+            </a>
+            <a href="./service.html" class="nav-link">
+              <i class="fa-solid fa-wand-magic-sparkles"></i> Services
+            </a>
+            <a href="./booking.html" class="nav-link">
+              <i class="fa-regular fa-calendar"></i> Bookings
+            </a>
+            <a href="./wallet.html" class="nav-link">
+              <i class="fa-solid fa-wallet"></i> Wallet
+            </a>
+            <a href="./notification.html" class="nav-link active space-between">
+              <span><i class="fa-regular fa-bell"></i> Notifications</span>
+              <span class="notif-badge">1</span>
+            </a>
+            <a href="./policiesfaq.html" class="nav-link">
+              <i class="fa-regular fa-circle-question"></i> Policies & FAQ
+            </a>
+            <a href="./settings.html" class="nav-link">
+              <i class="fa-solid fa-gear"></i> Settings
+            </a>
+          </nav>
+        </div>
+
+        <div class="sidebar-bottom">
+          <div class="wallet-card">
+            <small>Sahulat Wallet</small>
+            <h3>PKR 5,000</h3>
+          </div>
+
+          <div class="user-profile">
+            <div class="user-left">
+              <div class="avatar">NE</div>
+              <div>
+                <h4>neha</h4>
+                <p>Customer</p>
+              </div>
+            </div>
+            <a href="#logout" class="logout-icon" title="Logout">
+              <i class="fa-solid fa-arrow-right-from-bracket"></i>
+            </a>
+          </div>
+        </div>
+      </aside>
+      <!-- ///SIDEBAR END/// -->
+
+      <!-- ///MAIN SIDE/// -->
+      <div class="mainside">
+        <div class="top-header">
+          <div>
+            <h1>Notifications</h1>
+            <p>Your booking updates, payments and account alerts — all in one place</p>
+          </div>
+
+          <div class="header-actions">
+            <button class="btn-outline btn-sm">
+              <i class="fa-solid fa-check-double"></i> Mark all as read
+            </button>
+            <button class="btn-outline btn-sm btn-danger-soft">
+              <i class="fa-regular fa-trash-can"></i> Clear all
+            </button>
+          </div>
+        </div>
+
+        <!-- TABS -->
+        <div class="notif-tabs">
+          <button class="tab-btn active">
+            All <span class="tab-count">5</span>
+          </button>
+          <button class="tab-btn">
+            Unread <span class="tab-count">1</span>
+          </button>
+          <button class="tab-btn">Bookings</button>
+          <button class="tab-btn">Payments</button>
+          <button class="tab-btn">System</button>
+        </div>
+
+        <p class="results-info">
+          You have <strong>1</strong> unread notification
+        </p>
+
+        <!-- NOTIFICATIONS LIST -->
+        <div class="notif-list">
+          <!-- 1. UNREAD -->
+          <article class="notif-card unread">
+            <div class="notif-icon green-soft">
+              <i class="fa-regular fa-circle-check"></i>
+            </div>
+
+            <div class="notif-main">
+              <div class="notif-title-row">
+                <h3>Booking Confirmed — AC Repair & Service</h3>
+                <span class="notif-time">
+                  <i class="fa-regular fa-clock"></i> 5 min ago
+                </span>
+              </div>
+              <p class="notif-desc">
+                Ali Cool Services has confirmed your booking
+                <span class="notif-id">#SH-10241</span> for today at 2:00 PM.
+                The specialist is on the way.
+              </p>
+              <div class="notif-actions">
+                <a href="./booking.html" class="btn-primary btn-sm">View Booking</a>
+                <a href="#track" class="btn-outline btn-sm">Track</a>
+              </div>
+            </div>
+            <span class="unread-dot" title="Unread"></span>
+          </article>
+
+          <!-- 2. READ -->
+          <article class="notif-card">
+            <div class="notif-icon blue-soft">
+              <i class="fa-solid fa-wallet"></i>
+            </div>
+
+            <div class="notif-main">
+              <div class="notif-title-row">
+                <h3>Payment Successful</h3>
+                <span class="notif-time">
+                  <i class="fa-regular fa-clock"></i> 2 hours ago
+                </span>
+              </div>
+              <p class="notif-desc">
+                PKR 1,500 has been deducted from your Sahulat Wallet for booking
+                <span class="notif-id">#SH-10241</span> (AC Repair & Service).
+              </p>
+              <div class="notif-actions">
+                <a href="./wallet.html" class="btn-primary btn-sm">View Wallet</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 3. READ -->
+          <article class="notif-card">
+            <div class="notif-icon yellow-soft">
+              <i class="fa-solid fa-rotate-left"></i>
+            </div>
+
+            <div class="notif-main">
+              <div class="notif-title-row">
+                <h3>Refund Processed</h3>
+                <span class="notif-time">
+                  <i class="fa-regular fa-clock"></i> Yesterday
+                </span>
+              </div>
+              <p class="notif-desc">
+                PKR 1,200 has been refunded to your Sahulat Wallet for the
+                cancelled booking <span class="notif-id">#SH-10170</span>
+                (Certified Electrician).
+              </p>
+              <div class="notif-actions">
+                <a href="./wallet.html" class="btn-primary btn-sm">View Wallet</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 4. READ -->
+          <article class="notif-card">
+            <div class="notif-icon pink-soft">
+              <i class="fa-solid fa-star"></i>
+            </div>
+
+            <div class="notif-main">
+              <div class="notif-title-row">
+                <h3>Rate your recent service</h3>
+                <span class="notif-time">
+                  <i class="fa-regular fa-clock"></i> 2 days ago
+                </span>
+              </div>
+              <p class="notif-desc">
+                How was your experience with <strong>Glow by Hira</strong> for
+                "Beautician at Home"? Your feedback helps others choose better.
+              </p>
+              <div class="notif-actions">
+                <a href="#rate" class="btn-primary btn-sm">Rate Now</a>
+                <a href="#later" class="btn-outline btn-sm">Maybe Later</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 5. READ -->
+          <article class="notif-card">
+            <div class="notif-icon purple-soft">
+              <i class="fa-solid fa-shield-halved"></i>
+            </div>
+
+            <div class="notif-main">
+              <div class="notif-title-row">
+                <h3>Account Security Update</h3>
+                <span class="notif-time">
+                  <i class="fa-regular fa-clock"></i> 3 days ago
+                </span>
+              </div>
+              <p class="notif-desc">
+                Your account password was successfully updated. If this wasn't
+                you, please contact support immediately.
+              </p>
+              <div class="notif-actions">
+                <a href="#security" class="btn-outline btn-sm">
+                  Review Security
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+      <!-- ///MAIN SIDE END/// -->
+    </div>
+  </body>
+</html>

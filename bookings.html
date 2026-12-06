@@ -1,0 +1,311 @@
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Bookings • Sahulat</title>
+
+    <!-- FONT AWESOME CDN -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
+      integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+
+    <!-- SHARED STYLES (sidebar + base) -->
+    <link rel="stylesheet" href="./style.css" />
+
+    <!-- BOOKINGS PAGE STYLES -->
+    <link rel="stylesheet" href="./bookings.css" />
+  </head>
+  <body>
+    <div class="wrapper">
+      <!-- ///SIDEBAR/// -->
+      <aside class="sidebar">
+        <div class="sidebar-top">
+          <a href="./index.html" class="logo">
+            <img
+              src="./assites/sahulat-logo-transparent (1).png"
+              alt="Sahulat"
+            />
+          </a>
+
+          <nav class="side-nav">
+            <a href="./index.html" class="nav-link">
+              <i class="fa-solid fa-table-cells-large"></i> Dashboard
+            </a>
+            <a href="./service.html" class="nav-link">
+              <i class="fa-solid fa-wand-magic-sparkles"></i> Services
+            </a>
+            <a href="./bookings.html" class="nav-link active">
+              <i class="fa-regular fa-calendar"></i> Bookings
+            </a>
+            <a href="./wallet.html" class="nav-link">
+              <i class="fa-solid fa-wallet"></i> Wallet
+            </a>
+            <a href="#notifications" class="nav-link space-between">
+              <span><i class="fa-regular fa-bell"></i> Notifications</span>
+              <span class="notif-badge">1</span>
+            </a>
+            <a href="./bookings.html" class="nav-link">
+              <i class="fa-regular fa-circle-question"></i> Policies & FAQ
+            </a>
+            <a href="./settings.html" class="nav-link">
+              <i class="fa-solid fa-gear"></i> Settings
+            </a>
+          </nav>
+        </div>
+
+        <div class="sidebar-bottom">
+          <div class="wallet-card">
+            <small>Sahulat Wallet</small>
+            <h3>PKR 5,000</h3>
+          </div>
+
+          <div class="user-profile">
+            <div class="user-left">
+              <div class="avatar">NE</div>
+              <div>
+                <h4>neha</h4>
+                <p>Customer</p>
+              </div>
+            </div>
+            <a href="#logout" class="logout-icon" title="Logout">
+              <i class="fa-solid fa-arrow-right-from-bracket"></i>
+            </a>
+          </div>
+        </div>
+      </aside>
+      <!-- ///SIDEBAR END/// -->
+
+      <!-- ///MAIN SIDE/// -->
+      <div class="mainside">
+        <div class="top-header">
+          <div>
+            <h1>My Bookings</h1>
+            <p>Track, reschedule or cancel your service bookings</p>
+          </div>
+          <a href="./service.html" class="btn-primary">+ Book a Service</a>
+        </div>
+
+        <!-- TABS -->
+        <div class="booking-tabs">
+          <button class="tab-btn active">
+            All <span class="tab-count">5</span>
+          </button>
+          <button class="tab-btn">
+            Upcoming <span class="tab-count">2</span>
+          </button>
+          <button class="tab-btn">
+            Active <span class="tab-count">1</span>
+          </button>
+          <button class="tab-btn">Completed</button>
+          <button class="tab-btn">Cancelled</button>
+        </div>
+
+        <p class="results-info"><strong>5</strong> bookings found</p>
+
+        <!-- BOOKINGS LIST -->
+        <div class="booking-list">
+          <!-- ///// 1. ACTIVE ///// -->
+          <article class="booking-card">
+            <div class="booking-icon cyan-soft">
+              <i class="fa-solid fa-snowflake"></i>
+            </div>
+
+            <div class="booking-main">
+              <div class="booking-title-row">
+                <h3>AC Repair & Service</h3>
+                <span class="status-badge status-active">
+                  <i class="fa-solid fa-circle"></i> Active
+                </span>
+              </div>
+              <p class="booking-specialist">
+                <i class="fa-regular fa-user"></i> Ali Cool Services &nbsp;•&nbsp;
+                <span class="booking-id">#SH-10241</span>
+              </p>
+
+              <div class="booking-meta">
+                <span><i class="fa-regular fa-calendar"></i> Today</span>
+                <span><i class="fa-regular fa-clock"></i> 2:00 PM</span>
+                <span><i class="fa-solid fa-location-dot"></i> DHA Phase 6</span>
+              </div>
+
+              <!-- Timeline -->
+              <div class="timeline">
+                <span class="step done"><i class="fa-solid fa-check"></i> Confirmed</span>
+                <span class="line"></span>
+                <span class="step done"><i class="fa-solid fa-check"></i> Assigned</span>
+                <span class="line active"></span>
+                <span class="step current">In Progress</span>
+              </div>
+            </div>
+
+            <div class="booking-side">
+              <div class="price">PKR 1,500 <small>per visit</small></div>
+              <div class="booking-actions">
+                <a href="#track" class="btn-primary btn-sm">Track</a>
+                <a href="#cancel" class="btn-outline btn-sm">Cancel</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- ///// 2. UPCOMING ///// -->
+          <article class="booking-card">
+            <div class="booking-icon blue-soft">
+              <i class="fa-solid fa-graduation-cap"></i>
+            </div>
+
+            <div class="booking-main">
+              <div class="booking-title-row">
+                <h3>Online Teaching</h3>
+                <span class="status-badge status-upcoming">
+                  <i class="fa-regular fa-clock"></i> Upcoming
+                </span>
+              </div>
+              <p class="booking-specialist">
+                <i class="fa-regular fa-user"></i> Ms. Ayesha Khan &nbsp;•&nbsp;
+                <span class="booking-id">#SH-10238</span>
+              </p>
+
+              <div class="booking-meta">
+                <span><i class="fa-regular fa-calendar"></i> Tomorrow</span>
+                <span><i class="fa-regular fa-clock"></i> 5:00 PM</span>
+                <span><i class="fa-solid fa-location-dot"></i> Gulshan-e-Iqbal</span>
+              </div>
+            </div>
+
+            <div class="booking-side">
+              <div class="price">PKR 2,000 <small>per session</small></div>
+              <div class="booking-actions">
+                <a href="#reschedule" class="btn-primary btn-sm">Reschedule</a>
+                <a href="#cancel" class="btn-outline btn-sm">Cancel</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- ///// 3. UPCOMING ///// -->
+          <article class="booking-card">
+            <div class="booking-icon green-soft">
+              <i class="fa-solid fa-broom"></i>
+            </div>
+
+            <div class="booking-main">
+              <div class="booking-title-row">
+                <h3>Home Deep Cleaning</h3>
+                <span class="status-badge status-upcoming">
+                  <i class="fa-regular fa-clock"></i> Upcoming
+                </span>
+              </div>
+              <p class="booking-specialist">
+                <i class="fa-regular fa-user"></i> SparkleClean Team &nbsp;•&nbsp;
+                <span class="booking-id">#SH-10229</span>
+              </p>
+
+              <div class="booking-meta">
+                <span><i class="fa-regular fa-calendar"></i> 12 Dec 2026</span>
+                <span><i class="fa-regular fa-clock"></i> 10:00 AM</span>
+                <span><i class="fa-solid fa-location-dot"></i> Clifton</span>
+              </div>
+            </div>
+
+            <div class="booking-side">
+              <div class="price">PKR 3,000 <small>per visit</small></div>
+              <div class="booking-actions">
+                <a href="#reschedule" class="btn-primary btn-sm">Reschedule</a>
+                <a href="#cancel" class="btn-outline btn-sm">Cancel</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- ///// 4. COMPLETED ///// -->
+          <article class="booking-card">
+            <div class="booking-icon pink-soft">
+              <i class="fa-solid fa-spa"></i>
+            </div>
+
+            <div class="booking-main">
+              <div class="booking-title-row">
+                <h3>Beautician at Home</h3>
+                <span class="status-badge status-completed">
+                  <i class="fa-solid fa-circle-check"></i> Completed
+                </span>
+              </div>
+              <p class="booking-specialist">
+                <i class="fa-regular fa-user"></i> Glow by Hira &nbsp;•&nbsp;
+                <span class="booking-id">#SH-10188</span>
+              </p>
+
+              <div class="booking-meta">
+                <span><i class="fa-regular fa-calendar"></i> 28 Nov 2026</span>
+                <span><i class="fa-regular fa-clock"></i> 4:00 PM</span>
+                <span><i class="fa-solid fa-location-dot"></i> Gulistan-e-Johar</span>
+              </div>
+
+              <div class="rating-row">
+                <span>Your rating:</span>
+                <span class="stars">
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                </span>
+              </div>
+            </div>
+
+            <div class="booking-side">
+              <div class="price">PKR 5,000 <small>per session</small></div>
+              <div class="booking-actions">
+                <a href="./service.html" class="btn-primary btn-sm">Rebook</a>
+                <a href="#invoice" class="btn-outline btn-sm">Invoice</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- ///// 5. CANCELLED ///// -->
+          <article class="booking-card cancelled">
+            <div class="booking-icon yellow-soft">
+              <i class="fa-solid fa-bolt"></i>
+            </div>
+
+            <div class="booking-main">
+              <div class="booking-title-row">
+                <h3>Certified Electrician</h3>
+                <span class="status-badge status-cancelled">
+                  <i class="fa-solid fa-xmark"></i> Cancelled
+                </span>
+              </div>
+              <p class="booking-specialist">
+                <i class="fa-regular fa-user"></i> Ustad Bilal &nbsp;•&nbsp;
+                <span class="booking-id">#SH-10170</span>
+              </p>
+
+              <div class="booking-meta">
+                <span><i class="fa-regular fa-calendar"></i> 20 Nov 2026</span>
+                <span><i class="fa-regular fa-clock"></i> 11:00 AM</span>
+                <span><i class="fa-solid fa-location-dot"></i> PECHS</span>
+              </div>
+
+              <p class="refund-note">
+                <i class="fa-solid fa-rotate-left"></i> PKR 1,200 refunded to your
+                Sahulat Wallet
+              </p>
+            </div>
+
+            <div class="booking-side">
+              <div class="price">PKR 1,200 <small>per visit</small></div>
+              <div class="booking-actions">
+                <a href="./service.html" class="btn-primary btn-sm">Rebook</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+      <!-- ///MAIN SIDE END/// -->
+    </div>
+  </body>
+</html>

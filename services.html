@@ -1,0 +1,271 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Services • Sahulat</title>
+
+    <!-- FONT AWESOME CDN -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
+      integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+
+    <!-- SHARED STYLES (sidebar + base) -->
+    <link rel="stylesheet" href="./style.css" />
+
+    <!-- SERVICES PAGE STYLES -->
+    <link rel="stylesheet" href="./service.css" />
+  </head>
+  <body>
+    <div class="wrapper">
+      <!-- ///SIDEBAR/// -->
+      <aside class="sidebar">
+        <div class="sidebar-top">
+          <a href="./index.html" class="logo">
+            <img
+              src="./assites/sahulat-logo-transparent (1).png"
+              alt="Sahulat"
+            />
+          </a>
+
+          <nav class="side-nav">
+            <a href="./index.html" class="nav-link">
+              <i class="fa-solid fa-table-cells-large"></i> Dashboard
+            </a>
+            <a href="./service.html" class="nav-link active">
+              <i class="fa-solid fa-wand-magic-sparkles"></i> Services
+            </a>
+            <a href="./bookings.html" class="nav-link">
+              <i class="fa-regular fa-calendar"></i> Bookings
+            </a>
+            <a href="./wallet.html" class="nav-link">
+              <i class="fa-solid fa-wallet"></i> Wallet
+            </a>
+            <a href="./notification.html" class="nav-link space-between">
+              <span><i class="fa-regular fa-bell"></i> Notifications</span>
+              <span class="notif-badge">1</span>
+            </a>
+            <a href="#policies" class="nav-link">
+              <i class="fa-regular fa-circle-question"></i> Policies & FAQ
+            </a>
+            <a href="./settings.html" class="nav-link">
+              <i class="fa-solid fa-gear"></i> Settings
+            </a>
+          </nav>
+        </div>
+
+        <div class="sidebar-bottom">
+          <div class="wallet-card">
+            <small>Sahulat Wallet</small>
+            <h3>PKR 5,000</h3>
+          </div>
+
+          <div class="user-profile">
+            <div class="user-left">
+              <div class="avatar">NE</div>
+              <div>
+                <h4>neha</h4>
+                <p>Customer</p>
+              </div>
+            </div>
+            <a href="#logout" class="logout-icon" title="Logout">
+              <i class="fa-solid fa-arrow-right-from-bracket"></i>
+            </a>
+          </div>
+        </div>
+      </aside>
+      <!-- ///SIDEBAR END/// -->
+
+      <!-- ///MAIN SIDE/// -->
+      <div class="mainside">
+        <div class="top-header">
+          <div>
+            <h1>Explore Services</h1>
+            <p>Verified specialists available near DHA Phase 6, Karachi</p>
+          </div>
+          <a href="#book" class="btn-primary">+ Book a Service</a>
+        </div>
+
+        <!-- TOOLBAR (Search + Filters) -->
+        <div class="services-toolbar">
+          <div class="search-box">
+            <i class="fa-solid fa-magnifying-glass"></i>
+            <input
+              type="text"
+              placeholder="Search services or specialists..."
+            />
+          </div>
+
+          <div class="filter-chips">
+            <button class="chip active">All</button>
+            <button class="chip">Education</button>
+            <button class="chip">Home Repair</button>
+            <button class="chip">Cleaning</button>
+            <button class="chip">Beauty</button>
+            <button class="chip">Tech</button>
+          </div>
+        </div>
+
+        <p class="results-info"><strong>6</strong> services available</p>
+
+        <!-- SERVICES GRID -->
+        <div class="services-grid">
+          <!-- CARD 1 -->
+          <article class="service-card">
+            <div class="service-media blue-soft">
+              <span class="cat-badge">Education</span>
+              <span class="verified-badge">
+                <i class="fa-solid fa-circle-check"></i> Verified
+              </span>
+              <i class="fa-solid fa-graduation-cap"></i>
+            </div>
+            <div class="service-body">
+              <h3>Online Teaching</h3>
+              <p class="provider">
+                <i class="fa-regular fa-user"></i> Ms. Ayesha Khan
+              </p>
+              <p class="meta">
+                <span><i class="fa-solid fa-location-dot"></i> Gulshan-e-Iqbal</span>
+                <span class="star"><i class="fa-solid fa-star"></i> 4.8 (120)</span>
+              </p>
+              <div class="service-footer">
+                <div class="price">PKR 2,000 <small>per session</small></div>
+                <a href="#book" class="btn-primary btn-sm">Book Now</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- CARD 2 -->
+          <article class="service-card">
+            <div class="service-media cyan-soft">
+              <span class="cat-badge">Home Repair</span>
+              <span class="verified-badge">
+                <i class="fa-solid fa-circle-check"></i> Verified
+              </span>
+              <i class="fa-solid fa-snowflake"></i>
+            </div>
+            <div class="service-body">
+              <h3>AC Repair & Service</h3>
+              <p class="provider">
+                <i class="fa-regular fa-user"></i> Ali Cool Services
+              </p>
+              <p class="meta">
+                <span><i class="fa-solid fa-location-dot"></i> DHA Phase 6</span>
+                <span class="star"><i class="fa-solid fa-star"></i> 4.6 (86)</span>
+              </p>
+              <div class="service-footer">
+                <div class="price">PKR 1,500 <small>per visit</small></div>
+                <a href="#book" class="btn-primary btn-sm">Book Now</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- CARD 3 -->
+          <article class="service-card">
+            <div class="service-media green-soft">
+              <span class="cat-badge">Cleaning</span>
+              <span class="verified-badge">
+                <i class="fa-solid fa-circle-check"></i> Verified
+              </span>
+              <i class="fa-solid fa-broom"></i>
+            </div>
+            <div class="service-body">
+              <h3>Home Deep Cleaning</h3>
+              <p class="provider">
+                <i class="fa-regular fa-user"></i> SparkleClean Team
+              </p>
+              <p class="meta">
+                <span><i class="fa-solid fa-location-dot"></i> Clifton</span>
+                <span class="star"><i class="fa-solid fa-star"></i> 4.9 (204)</span>
+              </p>
+              <div class="service-footer">
+                <div class="price">PKR 3,000 <small>per visit</small></div>
+                <a href="#book" class="btn-primary btn-sm">Book Now</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- CARD 4 -->
+          <article class="service-card">
+            <div class="service-media yellow-soft">
+              <span class="cat-badge">Home Repair</span>
+              <span class="verified-badge">
+                <i class="fa-solid fa-circle-check"></i> Verified
+              </span>
+              <i class="fa-solid fa-bolt"></i>
+            </div>
+            <div class="service-body">
+              <h3>Certified Electrician</h3>
+              <p class="provider">
+                <i class="fa-regular fa-user"></i> Ustad Bilal
+              </p>
+              <p class="meta">
+                <span><i class="fa-solid fa-location-dot"></i> PECHS</span>
+                <span class="star"><i class="fa-solid fa-star"></i> 4.5 (58)</span>
+              </p>
+              <div class="service-footer">
+                <div class="price">PKR 1,200 <small>per visit</small></div>
+                <a href="#book" class="btn-primary btn-sm">Book Now</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- CARD 5 -->
+          <article class="service-card">
+            <div class="service-media orange-soft">
+              <span class="cat-badge">Home Repair</span>
+              <span class="verified-badge">
+                <i class="fa-solid fa-circle-check"></i> Verified
+              </span>
+              <i class="fa-solid fa-wrench"></i>
+            </div>
+            <div class="service-body">
+              <h3>Plumbing & Leakage Fix</h3>
+              <p class="provider">
+                <i class="fa-regular fa-user"></i> Shahid Plumbers
+              </p>
+              <p class="meta">
+                <span><i class="fa-solid fa-location-dot"></i> North Nazimabad</span>
+                <span class="star"><i class="fa-solid fa-star"></i> 4.7 (73)</span>
+              </p>
+              <div class="service-footer">
+                <div class="price">PKR 1,000 <small>per visit</small></div>
+                <a href="#book" class="btn-primary btn-sm">Book Now</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- CARD 6 -->
+          <article class="service-card">
+            <div class="service-media pink-soft">
+              <span class="cat-badge">Beauty</span>
+              <span class="verified-badge">
+                <i class="fa-solid fa-circle-check"></i> Verified
+              </span>
+              <i class="fa-solid fa-spa"></i>
+            </div>
+            <div class="service-body">
+              <h3>Beautician at Home</h3>
+              <p class="provider">
+                <i class="fa-regular fa-user"></i> Glow by Hira
+              </p>
+              <p class="meta">
+                <span><i class="fa-solid fa-location-dot"></i> Gulistan-e-Johar</span>
+                <span class="star"><i class="fa-solid fa-star"></i> 4.8 (149)</span>
+              </p>
+              <div class="service-footer">
+                <div class="price">PKR 5,000 <small>per session</small></div>
+                <a href="#book" class="btn-primary btn-sm">Book Now</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+      <!-- ///MAIN SIDE END/// -->
+    </div>
+  </body>
+</html>

@@ -1,0 +1,176 @@
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Shulat</title>
+    <!-- FONT AWESOME CDN -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
+      integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <!-- CUSTOM STYLE SHEET -->
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <!-- /////DASHBOARD START   /////////// -->
+    <div class="wrapper">
+      <!-- ///LEFT SIDE BARRR//// -->
+      <aside class="sidebar">
+        <!-- Top Logo -->
+        <div class="sidebar-top">
+          <a href="#dashboard" class="logo">
+            <img
+              src="./assites/sahulat-logo-transparent (1).png"
+              alt="Sahulat"
+            />
+          </a>
+
+          <!-- Navigation Links -->
+          <nav class="side-nav">
+            <a href="#dashboard" class="nav-link active">
+              <i class="fa-solid fa-table-cells-large"></i> Dashboard
+            </a>
+            <a href="./services.html" class="nav-link">
+              <i class="fa-solid fa-wand-magic-sparkles"></i> Services
+            </a>
+            <a href="./bookings.html" class="nav-link">
+              <i class="fa-regular fa-calendar"></i> Bookings
+            </a>
+            <a href="./wallet.html" class="nav-link">
+              <i class="fa-solid fa-wallet"></i> Wallet
+            </a>
+            <a href="./notification.html" class="nav-link space-between">
+              <span><i class="fa-regular fa-bell"></i> Notifications</span>
+              <span class="notif-badge">1</span>
+            </a>
+            <a href="./policiesfaq.html" class="nav-link">
+              <i class="fa-regular fa-circle-question"></i> Policies & FAQ
+            </a>
+            <a href="./settings.html" class="nav-link">
+              <i class="fa-solid fa-gear"></i> Settings
+            </a>
+          </nav>
+        </div>
+
+        <div class="sidebar-bottom">
+          <div class="wallet-card">
+            <small>Sahulat Wallet</small>
+            <h3>PKR 5,000</h3>
+          </div>
+
+          <div class="user-profile">
+            <div class="user-left">
+              <div class="avatar">NE</div>
+              <div>
+                <h4>neha</h4>
+                <p>Customer</p>
+              </div>
+            </div>
+            <a href="#logout" class="logout-icon" title="Logout">
+              <i class="fa-solid fa-arrow-right-from-bracket"></i>
+            </a>
+          </div>
+        </div>
+      </aside>
+      <!-- ////LEFT SIDE BAR END/// -->
+      <!-- ////RIGHT SIDE BAR START //////// -->
+      <div class="mainside">
+        <div class="top-header">
+          <div>
+            <h1>Assalam-o-Alaikum, neha</h1>
+            <p>DHA Phase 6, Karachi • Real-time booking & wallet dashboard</p>
+          </div>
+          <a href="#book" class="btn-primary">+ Book a Service</a>
+        </div>
+
+        <!-- CARDS -->
+        <div class="stats">
+          <!-- Card 1 -->
+          <div class="stat-box">
+            <div class="icon-box blue-soft">
+              <i class="fa-solid fa-wallet"></i>
+            </div>
+            <div>
+              <h2>PKR 5,000</h2>
+              <p>Sahulat Wallet</p>
+            </div>
+          </div>
+
+          <!-- Card 2 -->
+          <div class="stat-box">
+            <div class="icon-box blue-soft">
+              <i class="fa-regular fa-clock"></i>
+            </div>
+            <div>
+              <h2>0</h2>
+              <p>Active Bookings</p>
+            </div>
+          </div>
+
+          <!-- Card 3 -->
+          <div class="stat-box">
+            <div class="icon-box green-soft">
+              <i class="fa-regular fa-circle-check"></i>
+            </div>
+            <div>
+              <h2>0</h2>
+              <p>Completed Visits</p>
+            </div>
+          </div>
+
+          <!-- Card 4 -->
+          <div class="stat-box">
+            <div class="icon-box yellow-soft">
+              <i class="fa-solid fa-sparkles"></i>
+            </div>
+            <div>
+              <h2>1+</h2>
+              <p>Verified Top Services</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="bottom-panels">
+          <div class="panel left-panel">
+            <div class="panel-header">
+              <h3>My Recent Bookings</h3>
+              <a href="#bookings" class="link-blue">Manage All</a>
+            </div>
+
+            <div class="empty-state">
+              <p>You have not booked any services yet.</p>
+              <a href="#services" class="btn-primary"
+                >Browse Verified Services</a
+              >
+            </div>
+          </div>
+
+          <div class="panel right-panel">
+            <div class="panel-header">
+              <h3>Top Verified Specialists</h3>
+              <a href="#services" class="link-blue">Explore Catalog</a>
+            </div>
+
+            <div class="specialist-box">
+              <div>
+                <span class="sit-badge"
+                  ><i class="fa-solid fa-shield-check"></i> SIT</span
+                >
+                <h4>Online Teaching</h4>
+                <p>Gulshan-e-Iqbal • ★ 0.0 • PKR 2,000</p>
+              </div>
+              <a href="#profile" class="arrow-link">→</a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- ////RIGHT SIDE BAR END //////// -->
+    </div>
+    <!-- //////// DASHBOARD END/////// -->
+  </body>
+</html>
